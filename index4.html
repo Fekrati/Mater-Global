@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطر العالمية للتعليم والتطوير</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:'#0f2a52',sea:'#1f6fb2',gold:'#c9a24b',cream:'#f9f7f1'},fontFamily:{sans:['Cairo','Tahoma','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style type="text/tailwindcss">
+html{scroll-behavior:smooth}
+section{scroll-margin-top:8rem}
+.wrap{@apply max-w-6xl mx-auto px-4}
+.h2{@apply text-3xl font-extrabold text-navy text-center mb-10}
+.btn{@apply inline-block rounded-lg px-6 py-3 font-bold bg-gold text-navy hover:brightness-110}
+.card{@apply bg-white rounded-xl border border-gold/30 border-t-4 border-t-gold p-6 text-center shadow-sm}
+.field{@apply w-full rounded-lg border border-gray-300 p-3 text-navy}
+</style>
+</head>
+<body class="bg-cream font-sans text-slate-700">
+<!-- ✏️ عدّل هنا: رقم الهاتف والشعار النصي -->
+<header class="sticky top-0 z-20 bg-white shadow">
+  <div class="bg-navy text-white text-sm"><div class="wrap flex justify-between py-2">
+    <a href="tel:+249916819736" dir="ltr">📞 0916819736</a><span>معاً.. نرتقي بالعلم ونبني المستقبل</span></div></div>
+  <div class="wrap flex items-center justify-between py-2 gap-2">
+    <a href="#home" class="flex items-center gap-2"><img src="logo.png" alt="شعار مطر العالمية" class="h-14 w-auto"><b class="text-navy sm:text-xl">مطر العالمية</b></a>
+    <a href="#contact" class="btn !px-4 !py-2">سجّل الآن</a>
+  </div>
+  <nav class="wrap flex gap-6 overflow-x-auto whitespace-nowrap pb-2 font-semibold text-navy">
+    <a href="#home">الرئيسية</a><a href="#stages">المراحل الدراسية</a><a href="#why">لماذا مدرستنا</a><a href="#stats">بالأرقام</a><a href="#news">الأخبار</a><a href="#contact">تواصل معنا</a>
+  </nav>
+</header>
+
+<!-- ✏️ عدّل هنا: عنوان البانر ونبذة الأكاديمية -->
+<section id="home" class="bg-gradient-to-b from-white to-cream py-14">
+  <div class="wrap grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <p class="inline-block bg-gold/20 rounded-full px-4 py-1 mb-5 text-navy">✓ التسجيل مفتوح</p>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-navy leading-snug">نرتقي بالعلم<br><span class="text-gold">ونبني المستقبل</span></h1>
+      <p class="my-6 text-lg">مطر العالمية أكاديمية للتعليم والتطوير، تشمل كل المراحل الدراسية والبحث العلمي والتدريب.</p>
+      <div class="flex flex-wrap gap-3"><a href="#contact" class="btn">التسجيل والقبول</a><a href="#stages" class="rounded-lg border-2 border-navy px-6 py-3 font-bold text-navy">المراحل الدراسية</a></div>
+    </div>
+    <img src="logo.png" alt="مطر العالمية للتعليم والتطوير" class="w-full max-w-sm mx-auto rounded-2xl">
+  </div>
+</section>
+
+<!-- ✏️ عدّل هنا: المراحل الدراسية -->
+<section id="stages" class="py-14"><div class="wrap">
+  <h2 class="h2">المراحل الدراسية</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    <div class="card"><div class="text-4xl">📘</div><h3 class="font-bold text-navy text-xl my-2">مرحلة الأساس</h3><p>تأسيس متين في القراءة والعلوم والرياضيات.</p></div>
+    <div class="card"><div class="text-4xl">🧪</div><h3 class="font-bold text-navy text-xl my-2">المرحلة المتوسطة</h3><p>تنمية التفكير ومهارات التعلّم.</p></div>
+    <div class="card"><div class="text-4xl">🎓</div><h3 class="font-bold text-navy text-xl my-2">المرحلة الثانوية</h3><p>إعداد أكاديمي للتفوق ودخول الجامعة.</p></div>
+    <div class="card"><div class="text-4xl">🔎</div><h3 class="font-bold text-navy text-xl my-2">البحث العلمي والتدريب</h3><p>دعم الباحثين ودورات تطوير المهارات.</p></div>
+  </div>
+</div></section>
+
+<!-- ✏️ عدّل هنا: عنوان المزايا (أسماء المزايا في آخر الملف) -->
+<section id="why" class="py-14 bg-white"><div class="wrap">
+  <h2 class="h2">لماذا مدرستنا</h2>
+  <div id="features" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+</div></section>
+
+<!-- ✏️ عدّل هنا: الأرقام: بدّل كل شرطة — برقمك -->
+<section id="stats" class="bg-navy text-white py-10">
+  <!-- اكتب أرقامك مكان الشرطات -->
+  <div class="wrap grid grid-cols-3 text-center gap-3">
+    <div><b class="block text-4xl text-gold">—</b>طالب وطالبة</div>
+    <div><b class="block text-4xl text-gold">—</b>معلم ومدرب</div>
+    <div><b class="block text-4xl text-gold">—</b>نسبة النجاح</div>
+  </div>
+</section>
+
+<!-- ✏️ عدّل هنا: الأخبار والأنشطة -->
+<section id="news" class="py-14"><div class="wrap">
+  <h2 class="h2">أخبار وأنشطة المدرسة</h2>
+  <div class="grid md:grid-cols-3 gap-5">
+    <article class="card"><div class="text-4xl">📝</div><h3 class="font-bold text-navy my-2">التسجيل</h3><p>استقبال طلبات الالتحاق عبر واتساب.</p></article>
+    <article class="card"><div class="text-4xl">🎤</div><h3 class="font-bold text-navy my-2">الندوات</h3><p>تُعلن مواعيد الندوات العلمية هنا.</p></article>
+    <article class="card"><div class="text-4xl">💡</div><h3 class="font-bold text-navy my-2">الاستشارات</h3><p>استشارات تعليمية وأكاديمية للطلاب والباحثين.</p></article>
+  </div>
+</div></section>
+
+<!-- ✏️ عدّل هنا: الإيميل والهاتف والخريطة -->
+<footer id="contact" class="bg-navy text-white pt-14 pb-6" style="scroll-margin-top:8rem">
+  <div class="wrap grid md:grid-cols-3 gap-8">
+    <div><img src="logo.png" alt="شعار مطر العالمية" class="w-40 rounded-xl mb-4"><p>أكاديمية للتعليم والتطوير.</p>
+      <p class="mt-3">✉️ <a href="mailto:tahirsam7@gmail.com">tahirsam7@gmail.com</a></p>
+      <p>📞 <a href="tel:+249916819736" dir="ltr">0916819736</a></p></div>
+    <form id="form" class="space-y-3">
+      <h3 class="text-gold text-xl font-bold">التسجيل والتواصل</h3>
+      <input id="name" required placeholder="الاسم" class="field">
+      <select id="stage" class="field"><option>مرحلة الأساس</option><option>المرحلة المتوسطة</option><option>المرحلة الثانوية</option><option>البحث العلمي والتدريب</option></select>
+      <button class="btn w-full">أرسل عبر واتساب</button>
+    </form>
+    <div><h3 class="text-gold text-xl font-bold mb-3">موقعنا</h3>
+      <iframe title="خريطة الموقع" loading="lazy" class="w-full h-56 rounded-xl" src="https://www.google.com/maps?q=Khartoum,Sudan&output=embed"></iframe></div>
+  </div>
+  <p class="text-center text-sm mt-10 opacity-70">© <span id="year"></span> مطر العالمية</p>
+</footer>
+<script>
+// ✏️ عدّل هنا: أسماء المزايا، ورقم الواتساب في آخر السكربت
+features.innerHTML=[['👨‍🏫','كادر مؤهل'],['📚','مناهج متميزة'],['💻','تعليم تفاعلي'],['🌍','رؤية عالمية'],['🔬','بحث علمي'],['🤝','متابعة وإرشاد']]
+.map(([i,t])=>`<div class="card"><div class="text-4xl">${i}</div><h3 class="font-bold text-navy mt-2">${t}</h3></div>`).join('');
+year.textContent=new Date().getFullYear();
+form.onsubmit=e=>{e.preventDefault();
+const m=`السلام عليكم، أرغب في التسجيل.\nالاسم: ${document.getElementById('name').value}\nالمرحلة: ${stage.value}`;
+location.href='https://wa.me/249916819736?text='+encodeURIComponent(m)};
+</script>
+</body>
+</html>
